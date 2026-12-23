@@ -1,5 +1,7 @@
 # City Council AI Invoice Verification: Manish
 
+**Live Demo:** https://council-invoice-verification.vercel.app
+
 ## The problem, in my words
 
 City Council Accounts Payable teams process supplier invoices arriving as PDFs and scanned images. Reviewing them manually is slow and error-prone: clerks have to re-key vendor details, bank numbers, line items, and totals while catching subtle risks such as:
