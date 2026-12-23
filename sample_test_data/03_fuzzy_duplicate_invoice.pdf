@@ -1,0 +1,84 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3119 >>
+stream
+0.063 0.145 0.247 rg 0 742 595 100 re f
+1.000 1.000 1.000 rg BT /F2 19 Tf 40 800 Td (Metro Civil Works) Tj ET
+0.820 0.870 0.930 rg BT /F1 9 Tf 40 780 Td (88 Quarry Avenue, Parramatta NSW 2150) Tj ET
+0.820 0.870 0.930 rg BT /F1 9 Tf 40 765 Td (ABN / Tax ID: 77 401 882 119) Tj ET
+0.980 0.800 0.350 rg BT /F2 18 Tf 430 796 Td (TAX INVOICE) Tj ET
+1.000 1.000 1.000 rg BT /F2 10 Tf 430 774 Td (Invoice #: INV-2026-0412-B) Tj ET
+0.960 0.970 0.980 rg 40 648 250 72 re f
+0.6 w 0.820 0.860 0.900 RG 40 648 250 72 re S
+0.350 0.420 0.500 rg BT /F2 8 Tf 52 703 Td (BILL TO) Tj ET
+0.100 0.140 0.200 rg BT /F2 10 Tf 52 686 Td (City Council) Tj ET
+0.300 0.360 0.420 rg BT /F1 9 Tf 52 670 Td (Accounts Payable Department) Tj ET
+0.300 0.360 0.420 rg BT /F1 9 Tf 52 657 Td (1 Civic Plaza, Metro City NSW 2000) Tj ET
+0.960 0.970 0.980 rg 315 648 240 72 re f
+0.6 w 0.820 0.860 0.900 RG 315 648 240 72 re S
+0.350 0.420 0.500 rg BT /F2 8 Tf 327 703 Td (INVOICE DETAILS) Tj ET
+0.300 0.360 0.420 rg BT /F1 9 Tf 327 685 Td (Invoice Number:) Tj ET
+0.100 0.140 0.200 rg BT /F2 9 Tf 430 685 Td (INV-2026-0412-B) Tj ET
+0.300 0.360 0.420 rg BT /F1 9 Tf 327 670 Td (Invoice Date:) Tj ET
+0.100 0.140 0.200 rg BT /F2 9 Tf 430 670 Td (2026-10-20) Tj ET
+0.300 0.360 0.420 rg BT /F1 9 Tf 327 655 Td (Due Date:) Tj ET
+0.100 0.140 0.200 rg BT /F2 9 Tf 430 655 Td (2026-11-19) Tj ET
+0.130 0.270 0.450 rg 40 593 515 24 re f
+1.000 1.000 1.000 rg BT /F2 9 Tf 50 601 Td (DESCRIPTION) Tj ET
+1.000 1.000 1.000 rg BT /F2 9 Tf 340 601 Td (QTY) Tj ET
+1.000 1.000 1.000 rg BT /F2 9 Tf 395 601 Td (UNIT PRICE) Tj ET
+1.000 1.000 1.000 rg BT /F2 9 Tf 480 601 Td (LINE TOTAL) Tj ET
+0.6 w 0.800 0.840 0.880 RG 40 565 m 555 565 l S
+0.100 0.140 0.200 rg BT /F1 9.5 Tf 50 575 Td (Asphalt resealing & kerb restoration - Stage 2) Tj ET
+0.100 0.140 0.200 rg BT /F1 9.5 Tf 344 575 Td (1) Tj ET
+0.100 0.140 0.200 rg BT /F1 9.5 Tf 397 575 Td ($16,772.73) Tj ET
+0.100 0.140 0.200 rg BT /F2 9.5 Tf 482 575 Td ($16,772.73) Tj ET
+0.6 w 0.800 0.840 0.880 RG 40 565 515 52 re S
+0.250 0.310 0.380 rg BT /F1 10 Tf 355 541 Td (Subtotal:) Tj ET
+0.100 0.140 0.200 rg BT /F2 10 Tf 478 541 Td ($16,772.73) Tj ET
+0.6 w 0.800 0.840 0.880 RG 345 533 m 555 533 l S
+0.250 0.310 0.380 rg BT /F1 10 Tf 355 517 Td (GST \(10%\):) Tj ET
+0.100 0.140 0.200 rg BT /F2 10 Tf 478 517 Td ($1,677.27) Tj ET
+0.063 0.145 0.247 rg 345 479 210 28 re f
+1.000 1.000 1.000 rg BT /F2 10.5 Tf 355 489 Td (TOTAL PAYABLE:) Tj ET
+0.980 0.800 0.350 rg BT /F2 11 Tf 474 489 Td ($18,450.00) Tj ET
+0.960 0.970 0.980 rg 40 397 285 76 re f
+0.6 w 0.820 0.860 0.900 RG 40 397 285 76 re S
+0.130 0.270 0.450 rg BT /F2 8 Tf 52 455 Td (ELECTRONIC FUNDS TRANSFER \(EFT\) DETAILS) Tj ET
+0.100 0.140 0.200 rg BT /F1 9 Tf 52 437 Td (Account Name: Metro Civil Works) Tj ET
+0.100 0.140 0.200 rg BT /F2 9 Tf 52 422 Td (BSB / Routing: 082-001) Tj ET
+0.100 0.140 0.200 rg BT /F2 9 Tf 52 407 Td (Account Number: 55443322) Tj ET
+0.350 0.400 0.460 rg BT /F1 9 Tf 40 369 Td (Notes: Roadworks contract #RC-2026-11.) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 40 46 Td (All amounts are in AUD. Please quote the invoice number on remittance advice.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3573
+%%EOF

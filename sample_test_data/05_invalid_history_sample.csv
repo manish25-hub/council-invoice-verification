@@ -1,0 +1,6 @@
+vendor_name,invoice_number,invoice_date,total_amount
+Bad Vendor Co,,2026-11-01,500.00
+Date Error Ltd,DE-100,not-a-date,250.00
+Negative Total Co,NT-200,2026-11-05,-99.00
+Dup Row Co,DR-300,2026-11-10,100.00
+Dup Row Co,DR-300,2026-11-10,100.00
