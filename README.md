@@ -24,7 +24,7 @@ The goal is a full-stack application that speeds up invoice intake with AI **wit
 - **Where should mathematical and duplicate checks live?**
   In pure Python (`Decimal` with `±0.01` tolerance), never delegated to the LLM. Every clerk edit re-runs the deterministic guardrails before approval.
 - **Should clerks ever need to use Swagger / `/docs`?**
-  No. Clerks only use the Next.js web UI at `http://localhost:3000`. FastAPI's `/docs` endpoint is strictly for developers, testers, and ERP integrations.
+  No. Clerks only use the Next.js web UI at `frontend`. FastAPI's `/docs` endpoint is strictly for developers, testers, and ERP integrations.
 - **SQLite vs. PostgreSQL—which is better?**
   SQLite is ideal for zero-setup local development and demos (`backend/council_invoices.db`). PostgreSQL is strongly recommended for real council production (concurrent multi-clerk writes, strict `NUMERIC`/`JSONB` types, role-based access, backups). The SQLAlchemy 2.0 layer supports both via `DATABASE_URL` in `backend/.env`.
 - **Which Gemini model should be used?**
